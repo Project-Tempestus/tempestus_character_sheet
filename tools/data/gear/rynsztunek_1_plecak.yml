@@ -5,6 +5,7 @@ ITEM_OPTIONS:
  - ["Worek", [""], [""]]
  - ["1T - Standardowy Plecak", [""], [""]]
  - ["2T - Ciężki Plecak", [""], [""]]
+ - ["3T - Elizjański Grav-Plecak", [""], ["ELYSIUM"]]
  - ["[WET] 2T - Power-Pack wz. Krieg", ["WET"], [""]]
  - ["[WET] 4T - Power-Pack wz. Tempestus", ["WET"], [""]]
  - ["[WET] 6T - Power-Pack wz. Hellgun", ["WET"], [""]]
