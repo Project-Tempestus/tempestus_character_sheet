@@ -10,3 +10,4 @@ ITEM_OPTIONS:
  - ["[WET]/[SRŻ]/[INŻ] 4T - Pas-Auspex", ["WET", "SRŻ", "INŻ"], [""]]
  - ["[SRŻ] 2T - Pas Oficerski", ["SRŻ"], [""]]
  - ["[CHR] 2T - Pas Medyczny", ["CHR"], [""]]
+ - ["[WET] [INŻ] 1P - Relikwiarz Zasobnikowy", ["WET", "INŻ"], [""]]

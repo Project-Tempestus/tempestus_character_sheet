@@ -4,3 +4,4 @@ INCLUDE_NONE: 1
 ITEM_OPTIONS:
  - ["2T - Bioniczna Ręka", [""], [""]]
  - ["3T - Bioniczne Ręce", [""], [""]]
+ - ["[WET] [INŻ] 5P - Corpus Ferrum", ["WET", "INŻ"], [""]]

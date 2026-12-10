@@ -8,3 +8,4 @@ ITEM_OPTIONS:
  - ["[INŻ] Maska p.gaz. wz. Krieg", ["INŻ"], ["KRIEG"]]
  - ["Maska p.gaz. wz. Krieg", [""], ["KRIEG"]]
  - ["[WET][SZT] 1P - Maska wz. Tempestus", ["WET", "SZT"], [""]]
+ - ["[WET][INŻ] 2P - Interfejs Biomechaniczny Dominus-I", ["WET", "INŻ"], [""]]
