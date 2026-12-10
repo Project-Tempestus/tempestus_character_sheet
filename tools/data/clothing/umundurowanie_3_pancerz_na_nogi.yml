@@ -5,6 +5,7 @@ ITEM_OPTIONS:
  - ["1T - Cadiańskie Ochraniacze",[""],["CADIA"]]
  - ["2T - Ochraniacze Flak",[""],[""]]
  - ["3T - Catachańskie Biegacze",[""],["CATACHAN"]]
+ - ["3T - Elizjańskie Nagolenniki Desantowe", [""], ["ELYSIUM"]]
  - ["[GRE] 2T - Nagolenniki Grenadierów",["GRE"],[""]]
  - ["[ZWD] 2T - Pancerz Zwiadowczy",["ZWD"],[""]]
  - ["[WET][SZT] 3P - Nagolenniki wz. Tempestus", ["WET", "SZT"], [""]]

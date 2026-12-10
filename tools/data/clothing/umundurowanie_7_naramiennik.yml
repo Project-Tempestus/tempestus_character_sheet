@@ -8,6 +8,7 @@ ITEM_OPTIONS:
  - ["[SZT] 1T - Szturmowe Pagony", ["SZT"], [""]]
  - ["[WET]/[SRŻ] 2T - Vostroyański Epolet", ["WET", "SRŻ"], ["VOSTROYA"]]
  - ["[INŻ] 2T - Kriegańskie Inżynieryjne Naramienniki", ["INŻ"], ["KRIEG"]]
+ - ["2T - Elizjańskie Osłony Desantowe", [""], ["ELYSIUM"]]
  - ["Cadiańskie Galony", [""], ["CADIA"]]
  - ["Naszywki Lotnicze", [""], [""]]
  - ["[WET][SZT] 1P - Naramienniki Tempestus", ["WET", "SZT"], [""]]
